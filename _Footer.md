@@ -1,1 +1,1 @@
-Made by [@s1887204](https://github.com/s1887204)
+Made and coded by [@s1887204](https://github.com/s1887204)
