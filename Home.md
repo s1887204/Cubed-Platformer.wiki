@@ -12,3 +12,5 @@ Welcome to the CubedPlatformerHTML wiki!
 
 [How to download to Android?](https://github.com/s1887204/Cubed-Platformer/wiki/Downloading-For-Android---Tutorial)
 
+[How to download for Windows 64-bit?](https://github.com/s1887204/Cubed-Platformer/wiki/Downloading-For-PC-(Windows)---Tutorial)
+
